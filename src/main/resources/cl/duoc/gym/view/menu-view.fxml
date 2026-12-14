@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="450.0" prefWidth="700.0" style="-fx-background-color: #1E293B;"
+            xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.gym.controller.MainController">
+
+    <Label layoutX="175.0" layoutY="60.0" text="SISTEMA GIMNASIO ET" textFill="WHITE">
+        <font><Font name="System Bold" size="32.0" /></font>
+    </Label>
+
+    <Label layoutX="210.0" layoutY="110.0" text="Seleccione el módulo que desea gestionar" textFill="#CBD5E1">
+        <font><Font size="15.0" /></font>
+    </Label>
+
+    <Button layoutX="140.0" layoutY="190.0" mnemonicParsing="false" onAction="#irASocios"
+            prefHeight="80.0" prefWidth="190.0"
+            style="-fx-background-color: #6dcc5a; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 15px;"
+            text="Gestión de Socios" />
+
+    <Button layoutX="370.0" layoutY="190.0" mnemonicParsing="false" onAction="#irAMembresias"
+            prefHeight="80.0" prefWidth="190.0"
+            style="-fx-background-color: #2127cf; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 15px;"
+            text="Gestión de Membresías" />
+
+    <Label layoutX="250.0" layoutY="380.0" text="Proyecto Examen Final - DSY1102" textFill="#94A3B8" />
+</AnchorPane>

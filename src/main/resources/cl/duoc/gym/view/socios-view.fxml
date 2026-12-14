@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="500.0" prefWidth="780.0" style="-fx-background-color: #F1F5F9;"
+            xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.gym.controller.MainController">
+
+    <Pane prefHeight="60.0" prefWidth="780.0" style="-fx-background-color: #6dcc5a;">
+        <Label layoutX="25.0" layoutY="17.0" text="Módulo de Socios" textFill="WHITE">
+            <font><Font name="System Bold" size="20.0" /></font>
+        </Label>
+        <Button layoutX="540.0" layoutY="15.0" onAction="#irAMenu"
+                style="-fx-background-color: #64748B; -fx-text-fill: white;" text="Volver al Menú" />
+        <Button layoutX="650.0" layoutY="15.0" onAction="#irAMembresias"
+                style="-fx-background-color: #2127cf; -fx-text-fill: white;" text="Ir a Membresías" />
+    </Pane>
+
+    <Label layoutX="30.0" layoutY="85.0" text="Registrar Nuevo Socio" textFill="#1E293B">
+        <font><Font name="System Bold" size="16.0" /></font>
+    </Label>
+
+    <Label layoutX="30.0" layoutY="125.0" text="RUT:" />
+    <TextField fx:id="txtRut" layoutX="30.0" layoutY="145.0" prefWidth="220.0" promptText="Ej: 21.166.850-4" />
+
+    <Label layoutX="30.0" layoutY="185.0" text="Nombre Completo:" />
+    <TextField fx:id="txtNombre" layoutX="30.0" layoutY="205.0" prefWidth="220.0" promptText="Ej: Ignacio Quijada" />
+
+    <Label layoutX="30.0" layoutY="245.0" text="Teléfono:" />
+    <TextField fx:id="txtTelefono" layoutX="30.0" layoutY="265.0" prefWidth="220.0" promptText="Ej: +56965967196" />
+
+    <Button layoutX="30.0" layoutY="315.0" onAction="#guardarSocio" prefHeight="35.0" prefWidth="220.0"
+            style="-fx-background-color: #6dcc5a; -fx-text-fill: white; -fx-font-weight: bold;" text="Guardar Socio" />
+
+    <TableView fx:id="tablaSocios" layoutX="280.0" layoutY="85.0" prefHeight="380.0" prefWidth="470.0">
+        <columns>
+            <TableColumn fx:id="colIdSocio" prefWidth="50.0" text="ID" />
+            <TableColumn fx:id="colRut" prefWidth="120.0" text="RUT" />
+            <TableColumn fx:id="colNombre" prefWidth="170.0" text="Nombre" />
+            <TableColumn fx:id="colTelefono" prefWidth="125.0" text="Teléfono" />
+        </columns>
+    </TableView>
+</AnchorPane>
