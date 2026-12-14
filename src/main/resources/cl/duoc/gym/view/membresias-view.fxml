@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="540.0" prefWidth="820.0" style="-fx-background-color: #F1F5F9;"
+            xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cl.duoc.gym.controller.MainController">
+
+    <Pane prefHeight="60.0" prefWidth="820.0" style="-fx-background-color: #2127cf;">
+        <Label layoutX="25.0" layoutY="17.0" text="Módulo de Membresías" textFill="WHITE">
+            <font><Font name="System Bold" size="20.0" /></font>
+        </Label>
+        <Button layoutX="580.0" layoutY="15.0" onAction="#irAMenu"
+                style="-fx-background-color: #64748B; -fx-text-fill: white;" text="Volver al Menú" />
+        <Button layoutX="690.0" layoutY="15.0" onAction="#irASocios"
+                style="-fx-background-color: #6dcc5a; -fx-text-fill: white;" text="Ir a Socios" />
+    </Pane>
+
+    <Label layoutX="25.0" layoutY="80.0" text="Nueva Membresía" textFill="#1E293B">
+        <font><Font name="System Bold" size="16.0" /></font>
+    </Label>
+
+    <Label layoutX="25.0" layoutY="110.0" text="Seleccione Socio:" />
+    <ComboBox fx:id="cmbSocio" layoutX="25.0" layoutY="130.0" prefWidth="230.0" />
+
+    <Label layoutX="25.0" layoutY="165.0" text="Código (Ej: MEM-003):" />
+    <TextField fx:id="txtCodigo" layoutX="25.0" layoutY="185.0" prefWidth="230.0" />
+
+    <Label layoutX="25.0" layoutY="220.0" text="Tipo de Plan:" />
+    <ComboBox fx:id="cmbTipo" layoutX="25.0" layoutY="240.0" prefWidth="230.0" />
+
+    <Label layoutX="25.0" layoutY="275.0" text="Precio Base ($):"/>
+    <TextField editable="false" fx:id="txtPrecio" layoutX="25.0" layoutY="295.0" prefWidth="110.0" style="-fx-background-color: #E2E8F0;"/>
+
+    <Label layoutX="145.0" layoutY="275.0" text="Meses:"/>
+    <TextField fx:id="txtMeses" layoutX="145.0" layoutY="295.0" prefWidth="110.0" text="1"/>
+
+    <Label layoutX="25.0" layoutY="330.0" text="Costo Matrícula ($):"/>
+    <TextField editable="false" fx:id="txtMatricula" layoutX="25.0" layoutY="350.0" prefWidth="230.0" style="-fx-background-color: #E2E8F0;"/>
+
+    <CheckBox fx:id="chkEntrenador" layoutX="25.0" layoutY="390.0" text="Incluye Entrenador (Premium)"/>
+
+    <Label fx:id="lblTotal" layoutX="25.0" layoutY="425.0" text="Total a pagar: $0" textFill="#1E3A8A">
+        <font><Font name="System Bold" size="14.0"/></font>
+    </Label>
+
+    <Button layoutX="25.0" layoutY="460.0" onAction="#guardarMembresia" prefHeight="35.0" prefWidth="230.0" style="-fx-background-color: #2127cf; -fx-text-fill: white; -fx-font-weight: bold;" text="Guardar Membresía"/>
+
+    <TableView fx:id="tablaMembresias" layoutX="280.0" layoutY="85.0" prefHeight="380.0" prefWidth="515.0">
+        <columns>
+            <TableColumn fx:id="colCodigo" prefWidth="80.0" text="Código"/>
+            <TableColumn fx:id="colSocio" prefWidth="140.0" text="Socio"/>
+            <TableColumn fx:id="colTipo" prefWidth="85.0" text="Tipo"/>
+            <TableColumn fx:id="colPrecio" prefWidth="80.0" text="Total ($)"/>
+            <TableColumn fx:id="colMeses" prefWidth="50.0" text="Meses"/>
+            <TableColumn fx:id="colEstado" prefWidth="75.0" text="Estado"/>
+        </columns>
+    </TableView>
+
+    <Button layoutX="280.0" layoutY="480.0" onAction="#cambiarEstado" style="-fx-background-color: #F59E0B; -fx-text-fill: white; -fx-font-weight: bold;" text="Activar / Desactivar"/>
+
+    <Button layoutX="430.0" layoutY="480.0" onAction="#eliminarMembresia" style="-fx-background-color: #EF4444; -fx-text-fill: white; -fx-font-weight: bold;" text="Eliminar Seleccionada"/>
+</AnchorPane>
