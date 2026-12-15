@@ -12,4 +12,6 @@ public interface MembresiaDAO {
     void actualizar(Membresia membresia) throws PersistenciaException;
 
     void eliminar(int id) throws PersistenciaException;
+
+
 }

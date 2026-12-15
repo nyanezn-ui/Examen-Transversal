@@ -149,4 +149,23 @@ public class MembresiaDaoMySQL implements MembresiaDAO {
                     + e.getMessage(), e);
         }
     }
+
+
+    public void eliminarSocio(int id) throws PersistenciaException {
+        if (id <= 0) {
+            throw new PersistenciaException("Identificador inválido para eliminar.");
+        }
+        String sql = "DELETE FROM socio WHERE id_socio=?";
+
+        try (Connection cn = ConexionBD.getConnection();
+             PreparedStatement ps = cn.prepareStatement(sql)) {
+
+            ps.setInt(1, id);
+            ps.executeUpdate();
+
+        } catch (SQLException e) {
+            throw new PersistenciaException("No fue posible eliminar la membresía: "
+                    + e.getMessage(), e);
+        }
+    }
 }
